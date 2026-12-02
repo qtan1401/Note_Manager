@@ -1,5 +1,5 @@
 # 📝 Note Manager
-Lê Quang Tấn - 524H0188
+Lê Quang Tấn
 
 
 Ứng dụng quản lý ghi chú với khả năng **cộng tác real-time**, **PWA offline**, và **thông báo email tự động**.
